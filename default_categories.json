@@ -30,27 +30,12 @@
     "tapStepPercent": 2.5
   },
   {
-    "id": "power_33_11_default",
-    "name": "Power (33kV/11kV)",
-    "ratings": [5.0, 10.0, 12.5, 20.0],
-    "ratingUnit": "MVA",
-    "isThreePhase": true,
-    "vectorGroup": "Dyn11",
-    "primaryVoltageV": 33000.0,
-    "secondaryVoltageV": 11000.0,
-    "targetRefTempC": 75.0,
-    "ratedTapPercent": 5.0,
-    "maxTapPercent": 6.0,
-    "minTapPercent": -18.0,
-    "tapStepPercent": 1.5
-  },
-  {
     "id": "power_33_11_55_default",
     "name": "Power (33kV/11.55kV)",
     "ratings": [5.0, 10.0, 12.5, 20.0],
     "ratingUnit": "MVA",
     "isThreePhase": true,
-    "vectorGroup": "YNyn0",
+    "vectorGroup": "Dyn1",
     "primaryVoltageV": 33000.0,
     "secondaryVoltageV": 11550.0,
     "targetRefTempC": 75.0,
