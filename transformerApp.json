@@ -2,17 +2,9 @@
   "app_status": {
     "maintenance_mode": false
   },
-  "2fe31aaa5ab622ec": {
-    "user_name": "Iqbal (Developer)",
-    "device_type": "Mobile Phone (Android)",
-    "status": "allowed",
-    "role": "admin",
-    "email": "developer@example.com",
-    "valid_until": "2030-12-31T23:59:59Z"
-  },
   "a55d832bc3db7d6a": {
     "user_name": "Testing PC Pro",
-    "device_type": "PC / Web Browser",
+    "device_type": "PC \/ Web Browser",
     "status": "allowed",
     "role": "pro",
     "email": "pro@example.com",
@@ -24,6 +16,14 @@
     "status": "allowed",
     "role": "normal",
     "email": "client@example.com",
+    "valid_until": "2030-12-31T23:59:59Z"
+  },
+  "2fe31aaa5ab622ec": {
+    "user_name": "Iqbal (Developer)",
+    "device_type": "Mobile Phone (Android)",
+    "status": "allowed",
+    "role": "admin",
+    "email": "iqbalftr@gmail.com",
     "valid_until": "2030-12-31T23:59:59Z"
   }
 }
