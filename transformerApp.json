@@ -1,22 +1,29 @@
-
 {
   "app_status": {
-    "maintenance_mode": false,
-    "maintenance_message": "Server under scheduled maintenance. Please check back later.",
-     },
-    "2fe31aaa5ab622ec": {
-      "user_name": "Iqbal",
-      "device_type": "Mobile Phone (Android)",
-      "email": "iqbalftr",
-      "status": "allowed",
-      "valid_until": "2030-12-31T23:59:59Z"
-    },
-    "a55d832bc3db7d6a": {
-      "user_name": "Testing PC",
-      "device_type": "PC / Web Browser",
-      "email": "iqbalftr@gmail.com",
-      "status": "allowed",
-      "valid_until": "2030-12-31T23:59:59Z"
-    }
+    "maintenance_mode": false
+  },
+  "2fe31aaa5ab622ec": {
+    "user_name": "Iqbal (Developer)",
+    "device_type": "Mobile Phone (Android)",
+    "status": "allowed",
+    "role": "developer",
+    "email": "developer@example.com",
+    "valid_until": "2030-12-31T23:59:59Z"
+  },
+  "a55d832bc3db7d6a": {
+    "user_name": "Testing PC Pro",
+    "device_type": "PC / Web Browser",
+    "status": "allowed",
+    "role": "pro",
+    "email": "pro@example.com",
+    "valid_until": "2030-12-31T23:59:59Z"
+  },
+  "sample_normal_device_id": {
+    "user_name": "Standard Client",
+    "device_type": "Android Phone",
+    "status": "allowed",
+    "role": "normal",
+    "email": "client@example.com",
+    "valid_until": "2030-12-31T23:59:59Z"
   }
 }
