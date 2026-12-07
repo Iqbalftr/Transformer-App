@@ -22,7 +22,7 @@
     "user_name": "Iqbal (Developer)",
     "device_type": "Mobile Phone (Android)",
     "status": "allowed",
-    "role": "normal",
+    "role": "admin",
     "email": "iqbalftr@gmail.com",
     "valid_until": "2030-12-31T23:59:59Z"
   }
